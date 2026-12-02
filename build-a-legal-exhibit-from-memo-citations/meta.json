@@ -1,0 +1,10 @@
+{
+  "title": "Build a Legal Exhibit from the Citations in a Memo",
+  "description": "Find each quoted passage in the source documents, collect the cited pages into one PDF, link each citation to its exhibit page, and flag quotes with multiple matches.",
+  "blog": null,
+  "tags": ["Legal", "Citations", "PDF", "Grounding", "Links", "Processing"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02"
+}
