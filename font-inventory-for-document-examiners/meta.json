@@ -1,0 +1,10 @@
+{
+  "title": "Build a Page-by-Page Font Inventory for a Document Examiner",
+  "description": "List the fonts used on each page of a PDF, flag patterns worth a closer look, and render matching page images at one resolution so an examiner can view each page beside its font list.",
+  "blog": null,
+  "tags": ["Forensics", "Fonts", "PDF", "Rendering"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02"
+}
