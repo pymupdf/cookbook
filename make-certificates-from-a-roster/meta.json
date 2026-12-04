@@ -1,0 +1,10 @@
+{
+  "title": "Make Certificates from a Roster Without Clipping Long Names",
+  "description": "Measure each name on a roster against the space on a certificate template, reduce the font size until it fits, and flag names that still won't fit at the minimum size or use characters the font can't draw.",
+  "blog": null,
+  "tags": ["Text", "Fonts", "Generation", "PDF", "Processing"],
+  "level": "Beginner",
+  "author": "Artifex",
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04"
+}
