@@ -1,0 +1,10 @@
+{
+  "title": "Turn an Emailed Supplier Invoice into a Shopify Draft-Order Payload",
+  "description": "Take the PDF invoice out of a supplier's email, read the shipping address separately from the line items, and map item codes, quantities and prices to the JSON for a Shopify draft order, leaving a missing item code blank.",
+  "blog": null,
+  "tags": ["Email", "Invoices", "Tables", "Text Extraction", "Shopify", "Processing"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04"
+}
