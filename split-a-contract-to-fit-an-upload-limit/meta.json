@@ -1,0 +1,10 @@
+{
+  "title": "Split a Contract to Fit an OCR Service's Upload Limit",
+  "description": "Split a PDF into parts whose saved size in bytes fits an upload limit, keep a map to the original page numbers, and flag any page that exceeds the limit on its own.",
+  "blog": null,
+  "tags": ["OCR", "Split", "PDF", "File size"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03"
+}
