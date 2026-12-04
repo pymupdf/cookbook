@@ -1,0 +1,10 @@
+{
+  "title": "Editing Form Fields in a PDF",
+  "description": "Guide on how to edit form fields in a PDF using PyMuPDF, including updating values and saving changes.",
+  "blog": "https://pymupdf.io/blog/pymupdf-2-2-form-fields-made-easy",
+  "tags": ["Processing", "Forms", "PyMuPDF 2.2"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-04",
+  "updatedAt": "2026-12-04"
+}
