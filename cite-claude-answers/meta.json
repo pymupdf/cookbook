@@ -1,10 +1,10 @@
 {
   "title": "Cite Claude Answers",
-  "description": "Sends a PDF to Claude with citations enabled, locates each cited passage on the page with PyMuPDF, highlights it, and exports coordinates for a web viewer.",
+  "description": "Locate Claude citations with exact and fuzzy search in PyMuPDF 2.2, highlight review candidates, and export page coordinates with review status.",
   "blog": "https://pymupdf.io/blog/cite-claude-answers-at-the-exact-spot-in-the-pdf",
   "tags": ["AI", "Citations", "PDF", "Grounding"],
   "level": "Intermediate",
   "author": "Artifex",
   "publishedAt": "2026-11-10",
-  "updatedAt": "2026-11-10"
+  "updatedAt": "2026-12-05"
 }
