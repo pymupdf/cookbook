@@ -1,0 +1,10 @@
+{
+  "title": "Put Translated Paragraphs Back in Their Original Positions",
+  "description": "Extract each paragraph's box and style for translation, write the translated text back into the same boxes in the same style, and list the paragraphs that overflow so an editor knows where to look.",
+  "blog": null,
+  "tags": ["Translation", "Text", "Layout", "PDF", "Redaction"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09"
+}
