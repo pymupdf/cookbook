@@ -1,0 +1,10 @@
+{
+  "title": "Prepare a Lease Packet for Electronic Signature",
+  "description": "Fill a lease form from tenant records, reopen each saved PDF to check both the stored and the visible value of every field, and flag missing required fields and cut-off values before the packet goes to the signing service.",
+  "blog": null,
+  "tags": ["Forms", "Widgets", "E-signature", "PDF", "Verification"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09"
+}
