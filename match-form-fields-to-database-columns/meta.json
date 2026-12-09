@@ -1,0 +1,10 @@
+{
+  "title": "Match Unfamiliar PDF Form Fields to Database Columns",
+  "description": "List a form's internal field names with their labels, tooltips and rules, propose a database column for each, and fill the form from one record to check what each field actually saves and shows.",
+  "blog": null,
+  "tags": ["Forms", "Widgets", "Database", "PDF", "Verification"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09"
+}
