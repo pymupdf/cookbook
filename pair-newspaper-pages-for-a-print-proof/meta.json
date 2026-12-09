@@ -1,0 +1,10 @@
+{
+  "title": "Pair Newspaper Pages for a Print Proof",
+  "description": "Read the folio and trimmed size of each page PDF, arrange the pages into printer's pairs in press order, and make a proof and job sheet that flag missing partners and pages at the wrong size.",
+  "blog": null,
+  "tags": ["Print", "Imposition", "Proofing", "PDF", "Page size"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09"
+}
