@@ -1,0 +1,10 @@
+{
+  "title": "Apply Approved Redactions Across Copies of a Document",
+  "description": "Find each approved passage in every copy of a document by its text, whatever page it falls on, flag approvals that match more than once or not at all, and check that each saved copy lost exactly the approved text and nothing next to it.",
+  "blog": null,
+  "tags": ["Redaction", "Search", "PDF", "Verification"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09"
+}
