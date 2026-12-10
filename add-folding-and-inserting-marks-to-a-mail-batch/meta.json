@@ -1,0 +1,10 @@
+{
+  "title": "Add Folding and Inserting Marks to a Print-and-Mail Batch",
+  "description": "Combine letters in mailing order with each letter on new sheets, draw OMR marks for a folding and inserting machine from its layout, and verify every mark's coordinates and the envelope sets they encode in the saved batch.",
+  "blog": null,
+  "tags": ["Print", "Layout", "PDF", "Processing", "Verification"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10"
+}
