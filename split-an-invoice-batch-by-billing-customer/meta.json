@@ -1,0 +1,10 @@
+{
+  "title": "Split an Invoice Batch by Billing Customer and Catch Missing Store Numbers",
+  "description": "Split one PDF of invoices into a file per billing customer, keeping multipage invoices together, and return a review list of invoices missing a store number or with pages missing or out of order.",
+  "blog": null,
+  "tags": ["Split", "Invoices", "Text Extraction", "PDF", "Processing"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10"
+}
