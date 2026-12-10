@@ -1,0 +1,10 @@
+{
+  "title": "Put a Different Client Logo on Page Two of a Filled Report",
+  "description": "Replace a logo placeholder on page two of each filled report with the client's own logo, fitted inside the box without stretching, then reopen the saved file to check the form field values and the rest of the pages are unchanged.",
+  "blog": null,
+  "tags": ["Images", "Forms", "Layout", "PDF", "Verification"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10"
+}
