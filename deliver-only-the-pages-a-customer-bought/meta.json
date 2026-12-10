@@ -1,0 +1,10 @@
+{
+  "title": "Deliver Only the Pages a Customer Bought from a PDF Collection",
+  "description": "Index a PDF collection by the product code in each page header, check an order's codes and hold orders with unknown ones, then build a delivery file with only the bought pages and verify it before release.",
+  "blog": null,
+  "tags": ["Split", "Text Extraction", "PDF", "Processing", "Verification"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10"
+}
