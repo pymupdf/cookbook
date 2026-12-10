@@ -1,0 +1,10 @@
+{
+  "title": "Check a Financial Statement's Prior-Year Figures Against Last Year's Report",
+  "description": "Read statement tables from this year's and last year's annual reports, match line items and reporting periods, and highlight differing comparatives and restatements in the PDF for an auditor, then verify every highlight.",
+  "blog": null,
+  "tags": ["Grounding", "Tables", "Text Extraction", "PDF", "Verification", "Annotations"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-13-10",
+  "updatedAt": "2026-13-10"
+}
