@@ -1,0 +1,10 @@
+{
+  "title": "Verify Points Extracted from a Performance Curve",
+  "description": "Calibrate a vector chart's axes from its ticks, extract curve paths including Bézier segments as data points, plot them back on the source chart for review, and check every point against the original path and the datasheet's rated values.",
+  "blog": null,
+  "tags": ["Vector Graphics", "Charts", "PDF", "Verification", "Processing"],
+  "level": "Advanced",
+  "author": "Artifex",
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11"
+}
