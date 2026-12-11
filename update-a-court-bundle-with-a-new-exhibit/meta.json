@@ -1,0 +1,10 @@
+{
+  "title": "Update a Court Bundle When a New Exhibit Arrives",
+  "description": "Insert a late exhibit into a court bundle in the specified position, renumber the tabs, regenerate the page-number stamps, the index and the bookmarks, and check that every bookmark and index link opens the right page.",
+  "blog": null,
+  "tags": ["Legal", "Links", "Redaction", "PDF", "Verification"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11"
+}
