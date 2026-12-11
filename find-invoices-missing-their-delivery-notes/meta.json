@@ -1,0 +1,10 @@
+{
+  "title": "Find Invoices That Are Missing Their Delivery Notes",
+  "description": "Read a dispatch list table, index invoices and delivery notes page by page, check delivery notes for signatures, and list the deliveries still missing proof, then verify the results against the PDFs.",
+  "blog": null,
+  "tags": ["Invoices", "Tables", "Text Extraction", "PDF", "Verification"],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11"
+}
