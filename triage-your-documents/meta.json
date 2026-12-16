@@ -1,0 +1,17 @@
+{
+  "title": "Triage Your Documents",
+  "description": "Most pages in a document pile do not need OCR or a vision model. A few milliseconds of inspection per page can tell you which ones do, and send every other page down a path that costs almost nothing.",
+  "blog": null,
+  "tags": [
+    "Triage",
+    "Batch",
+    "Classify",
+    "OCR",
+    "PDF",
+    "PyMuPDF"
+  ],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16"
+}
