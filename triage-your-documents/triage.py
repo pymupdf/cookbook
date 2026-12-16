@@ -12,15 +12,15 @@ Routes, cheapest first:
     SKIP         blank or near-blank page
     TEXT         native text, simple reading order   -> page.get_text(sort=True)
     LAYOUT       native text with structure (tables, columns, formulas)
-                                 -> pymupdf4llm.to_markdown(path, pages=[...], use_ocr=False)
+                                 -> Document.to_markdown(pages=[...], use_ocr=False)
     FORM         interactive form fields             -> widget values, no OCR/LLM
     OCR_PARTIAL  native text plus scanned regions
-                                 -> pymupdf4llm.to_markdown(path, pages=[...], use_ocr=True)
+                                 -> Document.to_markdown(pages=[...], use_ocr=True)
                  Tesseract alone often reads nothing but the title of a scanned
                  ruled table; to_markdown adds RapidOCR and table detection
-                 (pip install rapidocr). Pass the path, not an open Document:
-                 with use_ocr=True, to_markdown adds its OCR text to the
-                 Document it is given.
+                 (pip install rapidocr). Run it on a fresh copy of the file,
+                 pymupdf.open(path): with use_ocr=True, to_markdown adds its
+                 OCR text to the Document it is given.
     OCR          no usable text layer, text-like image -> get_textpage_ocr(full=True)
     VISION       meaning is in graphics (photos, charts, diagrams) -> render clip for a VLM
 """
@@ -346,7 +346,7 @@ def triage(path: str, cfg: Config | None = None, workers: int = 1,
 
 
 def pages_by_route(report: dict) -> dict[str, list[int]]:
-    """0-based page numbers per route, ready for pymupdf4llm.to_markdown(path, pages=...)."""
+    """0-based page numbers per route, ready for Document.to_markdown(pages=...)."""
     out = {k: [] for k in ROUTES}
     for p in report["pages"]:
         out[p["route"]].append(p["page"] - 1)
