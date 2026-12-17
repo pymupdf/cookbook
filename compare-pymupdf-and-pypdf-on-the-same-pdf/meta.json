@@ -1,0 +1,10 @@
+{
+  "title": "Compare PyMuPDF and pypdf on the Same PDF, with Code and Coordinates",
+  "description": "Run PyMuPDF and pypdf side by side on one PDF: page geometry, plain text, text positions, image placement, links, annotations and form fields, with the actual code, the coordinates each reports, and a check that they agree once converted.",
+  "blog": null,
+  "tags": ["Comparison", "Text Extraction", "Coordinates", "PDF", "Verification"],
+  "level": "Beginner",
+  "author": "Artifex",
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15"
+}
