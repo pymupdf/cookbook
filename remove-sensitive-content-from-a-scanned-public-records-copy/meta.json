@@ -1,0 +1,17 @@
+{
+  "title": "Remove Sensitive Content from a Scanned Public-Records Copy",
+  "description": "Black out the approved regions of a scan at the pixel level, release a fresh PDF built only from the redacted images, and check that neither the original image, the hidden OCR text nor the rest of the file can reveal what was removed.",
+  "blog": null,
+  "tags": [
+    "Redaction",
+    "OCR",
+    "Images",
+    "PDF",
+    "Verification",
+    "Legal"
+  ],
+  "level": "Intermediate",
+  "author": "Artifex",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18"
+}
