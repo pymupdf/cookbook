@@ -1,0 +1,16 @@
+{
+  "title": "Understanding OCR with PyMuPDF",
+  "description": "See how doc.to_markdown() decides which pages need OCR, what the five OCR modes do with text from an earlier OCR run, and which engine reads the text.",
+  "blog": "https://pymupdf.io/blog/understanding-ocr-with-pymupdf",
+  "tags": [
+    "OCR",
+    "Markdown",
+    "PDF",
+    "Text Extraction",
+    "Verification"
+  ],
+  "level": "Beginner",
+  "author": "Artifex",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17"
+}
